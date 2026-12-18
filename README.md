@@ -11,7 +11,7 @@ Laboratório prático com Windows Server 2022 e Windows 11, simulando rotinas de
 ## Labs
 | Lab | Tema | Status |
 |---|---|---|
-| 01 | Ambiente: domínio, OUs e ingresso no domínio | Em andamento |
+| 01 | [Ambiente: domínio, OUs e ingresso no domínio](01-ambiente/README.md) | Concluído |
 | 02 | Usuários e senhas | Pendente |
 | 03 | Grupos e permissões | Pendente |
 | 04 | GPO | Pendente |
