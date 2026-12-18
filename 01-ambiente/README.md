@@ -14,29 +14,28 @@ Domínio: `lab.local`
 ## 1. Servidor no domínio
 O SRV-AD01 é o controlador do domínio lab.local.
 
-![Servidor](prints/01-dominio.png)
+![Servidor](01-dominio.png)
 
 ## 2. Estrutura de OUs
 Organizei o domínio em OUs: RH (com sub-OUs de Usuários e Computadores), Computadores, Usuários e Desligados.
 
-![OUs](prints/02-ous.png)
+![OUs](02-ous.png)
 
 ## 3. Usuários
 Usuários criados na OU RH > Usuários.
 
-![Usuários](prints/03-usuarios.png)
+![Usuários](03-usuarios.png)
 
 ## 4. Computador no domínio
 O TI-NOTE-01 está na OU RH > Computadores.
 
-![Computador](prints/04-computador.png)
-
+![Computador](04-computador.png)
 
 ## Problema encontrado: relação de confiança com o domínio
 
 **Chamado:** usuário não consegue logar no computador. Aparece "A relação fidedigna entre esta estação de trabalho e o domínio principal falhou".
 
-![Erro](prints/erro-confianca-01.png)
+![Erro](erro-confianca-01.png)
 
 **Causa:** a senha da conta do computador ficou diferente da registrada no AD, e o domínio deixou de confiar na máquina.
 
@@ -48,7 +47,7 @@ O TI-NOTE-01 está na OU RH > Computadores.
    ```
 3. O resultado foi `True`. Reiniciei e o login do usuário voltou a funcionar.
 
-![Reparo](prints/erro-confianca-02.png)
+![Reparo](erro-confianca-02.png)
 
 ## O que aprendi
 - Como o AD organiza usuários e computadores em OUs
