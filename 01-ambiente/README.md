@@ -31,10 +31,6 @@ O TI-NOTE-01 está na OU RH > Computadores.
 
 ![Computador](prints/04-computador.png)
 
-## 5. Login de usuário do domínio
-Login no Windows 11 com um usuário do domínio. O `hostname` mostra a máquina e o `whoami` mostra o usuário.
-
-![Cliente](prints/05-cliente.png)
 
 ## Problema encontrado: relação de confiança com o domínio
 
